@@ -2,3 +2,12 @@ demo Portail invité MikroTik
   summary Backend Go du portail invité : consentement, appareils approuvés, historique des connexions et paiement via ifay
   image portail.png
   video portail.mp4
+  tech Architecture
+    line Go avec net/http, sans framework, et PostgreSQL via pgx
+    line Pilotage des routeurs MikroTik par l'API RouterOS (go-routeros)
+    line Onze migrations SQL numérotées : appareils, sessions, paiements, utilisateurs, historique, consentement
+  tech Portail
+    line Page d'accueil avec consentement, retrait du consentement et page de confidentialité
+    line Interface multilingue
+    line Espace d'administration protégé : appareils approuvés, connexions actives, activité, export CSV
+    line Scripts d'installation du routeur et du point d'accès ouvert
