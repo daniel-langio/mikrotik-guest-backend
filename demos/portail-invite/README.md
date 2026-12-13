@@ -2,6 +2,8 @@
 
 > Backend Go du portail invité : consentement, appareils approuvés, historique des connexions et paiement via ifay.
 
+![Appareil en attente dans l'administration](portail.png)
+
 ## En bref
 
 - Consentement de l'invité avant l'accès au réseau.
